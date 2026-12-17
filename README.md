@@ -75,12 +75,13 @@ https://github.com/GRAMAYEBIE
 
 #### Programming & Automation
 <p>
-  <img src="https://img.shields.io/badge/Python-Advance-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
+  <img src="https://img.shields.io/badge/Python-Advanced-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
   <img src="https://img.shields.io/badge/R-Advanced-276DC3?style=flat&logo=r&logoColor=white" alt="R Skill Badge">
   <img src="https://img.shields.io/badge/Eviews,Stata-Advanced-276DC3?style=flat&logo=r&logoColor=white" alt="Eviews,Stata Skill Badge">
   <img src="https://img.shields.io/badge/JavaScript-Advanced-276DC3?style=flat&logo=r&logoColor=white" alt="JavaScript Skill badge">
   <img src="https://img.shields.io/badge/n8n-Advanced-E97627?style=flat&logo=n8n&logoColor=white" alt="n8n Skill Badge">
-  <img src="https://img.shields.io/badge/n8n-Advanced-E97627?style=flat&logo=C++&logoColor=white" alt="C++ Skill Badge">
+  <img src="https://img.shields.io/badge/C++-Advanced-E97627?style=flat&logo=C++&logoColor=white" alt="C++ Skill Badge">
+  <img src="https://img.shields.io/badge/scala-Advanced-E97627?style=flat&logo=scala&logoColor=white" alt="scala Skill Badge">
 </p>
 
 #### Business Intelligence & Analytics
@@ -95,6 +96,10 @@ https://github.com/GRAMAYEBIE
 <p>
   <!-- 💡 Go to Shields.io to create your own badges -->
   <img src="https://img.shields.io/badge/kafka-Advanced-4479A1?style=flat&logo=mysql&logoColor=white" alt="Kafka Skill Badge">
+  <img src="https://img.shields.io/badge/Airflow-Advanced-4479A1?style=flat&logo=Airflow&logoColor=white" alt="Airflow Skill Badge">
+  <img src="https://img.shields.io/badge/dbt-Advanced-4479A1?style=flat&logo=dbt&logoColor=white" alt="dbt Skill Badge">
+  <img src="https://img.shields.io/badge/superset-Advanced-4479A1?style=flat&logo=superset&logoColor=white" alt="superset Skill Badge">
+  <img src="https://img.shields.io/badge/loki-Advanced-4479A1?style=flat&logo=loki&logoColor=white" alt="loki Skill Badge">
   <img src="https://img.shields.io/badge/ETL and ELT-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="ModelingSkill Badge">
   <img src="https://img.shields.io/badge/Docker-Expert-217346?style=flat&logo=Docker&logoColor=white" alt="Docker Skill Badge">
   <img src="https://img.shields.io/badge/S3%backet-Advanced-E97627?style=flat&logo=Minio&logoColor=white" alt="S3%backet Skill Badge">
@@ -105,7 +110,9 @@ https://github.com/GRAMAYEBIE
 
 #### Cloud & DevOps
 <p>
-  <img src="https://img.shields.io/badge/AWS-Advance-3776AB?style=flat&logo=AWS&logoColor=white" alt="AWS Skill Badge">
+  <img src="https://img.shields.io/badge/AWS-Advanced-3776AB?style=flat&logo=AWS&logoColor=white" alt="AWS Skill Badge">
+  <img src="https://img.shields.io/badge/Git-Advanced-3776AB?style=flat&logo=Git&logoColor=white" alt="Git Skill Badge">
+  <img src="https://img.shields.io/badge/Linux-Advanced-3776AB?style=flat&logo=Linux&logoColor=white" alt="Linus Skill Badge">
   <img src="https://img.shields.io/badge/laC-Advanced-E97627?style=flat&logo=Terraform&logoColor=white" alt="n8n Skill Badge">
   <img src="https://img.shields.io/badge/BigQuery-Advanced-E97627?style=flat&logo=BigQuery&logoColor=white" alt="BigQuery Skill Badge">
 </p>
