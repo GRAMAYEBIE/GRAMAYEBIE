@@ -106,6 +106,8 @@ https://www.linkedin.com/in/ayebie-zielequie-gram-meschac-257b2b254
   <img src="https://img.shields.io/badge/ETL and ELT-Expert-F2C811?style=flat&logo=powerbi&logoColor=black" alt="ModelingSkill Badge">
   <img src="https://img.shields.io/badge/Docker-Expert-217346?style=flat&logo=Docker&logoColor=white" alt="Docker Skill Badge">
   <img src="https://img.shields.io/badge/S3%backet-Advanced-E97627?style=flat&logo=Minio&logoColor=white" alt="S3%backet Skill Badge">
+  <img src="https://img.shields.io/badge/Redis-Advanced-E97627?style=flat&logo=Minio&logoColor=white" alt="redis Skill Badge">
+  <img src="https://img.shields.io/badge/Mongodb-Advanced-E97627?style=flat&logo=Minio&logoColor=white" alt="Mongodb Skill Badge">
   <img src="https://img.shields.io/badge/Postgres-Advanced-E97627?style=flat&logo=Postgres&logoColor=white" alt="Postgres Skill Badge">
   <img src="https://img.shields.io/badge/pGadmin-Advanced-E97627?style=flat&logo=PGadmin&logoColor=white" alt="PGadmin Skill Badge">
   <img src="https://img.shields.io/badge/kubernetes-Advanced-E97627?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes Skill Badge">
