@@ -21,9 +21,12 @@ I focus on combining performance,automation,and interpretability to build system
 When I'm not working with data, I enjoy Reading, learning new technologies,mentoring others, sport such as Karate and exploring innovative ideas that push my technical limits. I love the "aha!" moment when data reveals something new and useful. GIGO 
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-## Github 
+## Github & Email & Linkdlin
 
 https://github.com/GRAMAYEBIE
+ayebiemeschac@gmail.com
+https://www.linkedin.com/in/ayebie-zielequie-gram-meschac-257b2b254
+
 
 ## Interresting Project 
 
@@ -110,6 +113,7 @@ https://github.com/GRAMAYEBIE
 
 #### Cloud & DevOps
 <p>
+  <img src="https://img.shields.io/badge/Jenkins-Advanced-3776AB?style=flat&logo=Jenkins&logoColor=white" alt="Jenkins Skill Badge">
   <img src="https://img.shields.io/badge/AWS-Advanced-3776AB?style=flat&logo=AWS&logoColor=white" alt="AWS Skill Badge">
   <img src="https://img.shields.io/badge/Git-Advanced-3776AB?style=flat&logo=Git&logoColor=white" alt="Git Skill Badge">
   <img src="https://img.shields.io/badge/Linux-Advanced-3776AB?style=flat&logo=Linux&logoColor=white" alt="Linus Skill Badge">
