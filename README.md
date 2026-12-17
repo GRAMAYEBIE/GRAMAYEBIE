@@ -1,9 +1,8 @@
 ## Hi there, I'm Ayebie ZIELEQUIE GRAM MESCHAC 👋
 
 <div align="center">
-  <!--  You can customize the typing text in the "lines=" section of the URL below -->
-  <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Business+Intelligence;Turning+Data+into+Actionable+Insights;Data+Science;Data+Engineering;Data+Analyst;Power+Bi;Python alt="Typing SVG" />
+    <h3>Data Scientist & Data Engineer · Turning data into decisions</h3>
+   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Scientist+%26+Data+Engineer;MSc+Data+Science+%40+Academic+City;Turning+Data+into+Decisions;Python+%7C+SQL+%7C+Airflow+%7C+Power+BI" alt="Typing SVG" />
 </div>
 
 <!-- 🔗 Update these links with your own social media and contact information -->
