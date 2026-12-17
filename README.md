@@ -24,7 +24,9 @@ When I'm not working with data, I enjoy Reading, learning new technologies,mento
 ## Github & Email & Linkdlin
 
 https://github.com/GRAMAYEBIE
+
 ayebiemeschac@gmail.com
+
 https://www.linkedin.com/in/ayebie-zielequie-gram-meschac-257b2b254
 
 
