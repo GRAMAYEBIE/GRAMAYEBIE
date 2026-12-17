@@ -120,6 +120,7 @@ https://www.linkedin.com/in/ayebie-zielequie-gram-meschac-257b2b254
   <img src="https://img.shields.io/badge/Jenkins-Advanced-3776AB?style=flat&logo=Jenkins&logoColor=white" alt="Jenkins Skill Badge">
   <img src="https://img.shields.io/badge/AWS-Advanced-3776AB?style=flat&logo=AWS&logoColor=white" alt="AWS Skill Badge">
   <img src="https://img.shields.io/badge/Git-Advanced-3776AB?style=flat&logo=Git&logoColor=white" alt="Git Skill Badge">
+  <img src="https://img.shields.io/badge/Google Cloud-Advanced-3776AB?style=flat&logo=Git&logoColor=white" alt="Google Cloud Skill Badge">
   <img src="https://img.shields.io/badge/Linux-Advanced-3776AB?style=flat&logo=Linux&logoColor=white" alt="Linus Skill Badge">
   <img src="https://img.shields.io/badge/laC-Advanced-E97627?style=flat&logo=Terraform&logoColor=white" alt="n8n Skill Badge">
   <img src="https://img.shields.io/badge/BigQuery-Advanced-E97627?style=flat&logo=BigQuery&logoColor=white" alt="BigQuery Skill Badge">
