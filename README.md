@@ -2,7 +2,7 @@
 
 <div align="center">
     <h3>Data Scientist & Data Engineer · Turning data into decisions</h3>
-   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Scientist+%26+Data+Engineer;MSc+Data+Science+%40+Academic+City;Turning+Data+into+Decisions;Python+%7C+SQL+%7C+Airflow+%7C+Power+BI" alt="Typing SVG" />
+     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=2E9EF7&center=true&vCenter=true&multiline=false&width=760&lines=Data+Scientist+%E2%80%A2+Data+Engineer+%E2%80%A2+MLOps+Engineer;Real-Time+Fraud+Detection%3A+Kafka+%E2%86%92+FastAPI+%E2%86%92+MLflow;Semi-Supervised+Ensembles%3A+XGBoost+%2B+Isolation+Forest;Multi-Tenant+ML+SaaS+on+Docker+%26+Kubernetes;Orchestration%3A+Airflow+%E2%80%A2+Dagster+%E2%80%A2+ZenML;Medallion+Lakehouse%3A+MinIO+%E2%80%A2+PostgreSQL+%E2%80%A2+Pandera;Observability%3A+Prometheus+%2B+Grafana+in+Production;LLM+Agents+%26+RAG%3A+Ollama+%E2%80%A2+Qwen+%E2%80%A2+Embeddings;Deep+Learning%3A+PyTorch+%E2%80%A2+TensorFlow+%E2%80%A2+Computer+Vision;Data-Driven+FX+%26+Fixed+Income+Analytics;MSc+Data+Science+%40+Academic+City%2C+University" alt="Typing SVG" />
 </div>
 
 <!-- 🔗 Update these links with your own social media and contact information -->
