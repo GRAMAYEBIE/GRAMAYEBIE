@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ayebie-meschac-257b2b254/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="mailto:ayebiemeschac@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
-  <a href="https://www.youtube.com/@Datamindconsulting"><img src="https://img.shields.io/badge/YOUTUBE-Contact-red?style=for-the-badge&logo=youtube"></a>
+  <a href="https://www.youtube.com/@Datamindconsulting"><img src="https://img.shields.io/badge/YOUTUBE-My Chanel-red?style=for-the-badge&logo=youtube"></a>
 </p>
 
 ## 🚀 About Me 
